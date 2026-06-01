@@ -1,0 +1,3 @@
+class PrayerLocalDataSource {
+  const PrayerLocalDataSource();
+}

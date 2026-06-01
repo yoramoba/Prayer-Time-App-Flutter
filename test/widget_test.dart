@@ -1,18 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:prayer_time_app/main.dart';
+import 'package:prayer_time_app/app/app.dart';
 
 void main() {
-  testWidgets('Prayer app renders search controls', (
+  testWidgets('Islamic lifestyle app renders core navigation', (
     WidgetTester tester,
   ) async {
-    await tester.pumpWidget(const PrayerTimeApp());
+    await tester.pumpWidget(const IslamicLifestyleApp());
 
-    expect(find.text('Prayer Time'), findsOneWidget);
+    expect(find.text('Islamic Lifestyle'), findsOneWidget);
     expect(find.text('City'), findsOneWidget);
     expect(find.text('Country'), findsOneWidget);
     expect(find.byIcon(Icons.search), findsOneWidget);
+    expect(find.text('Quran'), findsWidgets);
+    expect(find.text('Qibla'), findsWidgets);
 
     await tester.pump();
   });

@@ -1,0 +1,3 @@
+class QuranController {
+  const QuranController();
+}

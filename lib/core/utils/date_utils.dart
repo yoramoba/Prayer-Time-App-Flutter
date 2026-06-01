@@ -1,0 +1,3 @@
+class IslamicDateUtils {
+  const IslamicDateUtils();
+}

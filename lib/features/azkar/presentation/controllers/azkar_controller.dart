@@ -1,0 +1,3 @@
+class AzkarController {
+  const AzkarController();
+}

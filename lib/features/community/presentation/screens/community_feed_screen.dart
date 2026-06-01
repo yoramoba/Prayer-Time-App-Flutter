@@ -1,0 +1,3 @@
+class CommunityFeedScreen {
+  const CommunityFeedScreen();
+}

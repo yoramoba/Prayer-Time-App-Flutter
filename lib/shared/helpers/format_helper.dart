@@ -1,0 +1,3 @@
+class FormatHelper {
+  const FormatHelper();
+}

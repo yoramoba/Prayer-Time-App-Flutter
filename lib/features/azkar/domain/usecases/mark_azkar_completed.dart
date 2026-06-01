@@ -1,0 +1,3 @@
+class MarkAzkarCompleted {
+  const MarkAzkarCompleted();
+}

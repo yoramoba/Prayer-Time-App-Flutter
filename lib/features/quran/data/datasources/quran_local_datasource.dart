@@ -1,0 +1,3 @@
+class QuranLocalDataSource {
+  const QuranLocalDataSource();
+}

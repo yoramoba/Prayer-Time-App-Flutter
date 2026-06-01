@@ -32,6 +32,12 @@ dependencies:
     sdk: flutter
 
   http: ^1.2.2
+  geolocator: ^14.0.2
+  google_sign_in: 6.2.2
+  just_audio: ^0.9.46
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  flutter_local_notifications: ^19.3.1
   cupertino_icons: ^1.0.8
 
 dev_dependencies:

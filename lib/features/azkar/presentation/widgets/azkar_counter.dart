@@ -1,0 +1,3 @@
+class AzkarCounter {
+  const AzkarCounter();
+}

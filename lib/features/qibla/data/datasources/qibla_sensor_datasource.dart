@@ -1,0 +1,3 @@
+class QiblaSensorDataSource {
+  const QiblaSensorDataSource();
+}

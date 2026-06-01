@@ -1,0 +1,3 @@
+class QuranAudioController {
+  const QuranAudioController();
+}

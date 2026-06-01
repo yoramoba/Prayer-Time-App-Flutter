@@ -1,0 +1,3 @@
+class QiblaController {
+  const QiblaController();
+}

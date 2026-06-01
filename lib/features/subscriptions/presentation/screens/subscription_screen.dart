@@ -1,0 +1,3 @@
+class SubscriptionScreen {
+  const SubscriptionScreen();
+}
